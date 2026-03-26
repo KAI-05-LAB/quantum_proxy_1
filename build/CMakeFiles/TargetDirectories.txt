@@ -1,0 +1,3 @@
+/home/user/quantum-proxy/build/CMakeFiles/quantum_proxy_bin.dir
+/home/user/quantum-proxy/build/CMakeFiles/edit_cache.dir
+/home/user/quantum-proxy/build/CMakeFiles/rebuild_cache.dir

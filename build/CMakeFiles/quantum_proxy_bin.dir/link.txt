@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/quantum_proxy_bin.dir/main.cpp.o -o quantum_proxy_bin  -Wl,-rpath,/nix/store/6anshb468jz486mc9dghwprk8svw9g6k-curl-8.4.0/lib:/usr/lib /usr/lib/libssl.so /usr/lib/libcrypto.so /nix/store/6anshb468jz486mc9dghwprk8svw9g6k-curl-8.4.0/lib/libcurl.so
